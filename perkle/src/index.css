@@ -1,0 +1,48 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --purple-deep: #1a1040;
+  --purple-mid: #2d1f6e;
+  --purple-brand: #534AB7;
+  --purple-light: #3C3489;
+  --purple-pale: #EDE9FF;
+  --purple-muted: #AFA9EC;
+  --purple-soft: #7F77DD;
+  --yellow-main: #FAC775;
+  --yellow-deep: #EF9F27;
+  --yellow-pale: #FFF3C4;
+  --yellow-warm: #FAEEDA;
+  --bg-app: #F2F2F7;
+  --bg-card: #ffffff;
+  --text-primary: #000000;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border: #E5E5EA;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  background: var(--purple-deep);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-app);
+}
+
+button { font-family: 'Poppins', system-ui, sans-serif; }
+
+::-webkit-scrollbar { display: none; }
+* { scrollbar-width: none; }
